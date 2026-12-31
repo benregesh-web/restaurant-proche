@@ -1,116 +1,47 @@
- <!DOCTYPE html>
-
-<html>
+<!doctype html>
+<html lang="fr">
 <head>
-  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
-  <title>Le Chef à Abidjan - Restaurant & Livraison</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f2e8">
+  <meta name="description" content="Le Chef à Abidjan, restaurant africain à Cocody. Attiéké poisson braisé, poulet braisé, tchep et spécialités locales. Commande sur WhatsApp.">
+  <title>Le Chef à Abidjan — Cuisine africaine à Cocody</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  
-  <header>
-    <nav>
-      <a href="#">Accueil</a>
-      <a href="#menu">Menu</a>
-      <a href="galerie">Galerie</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <header class="header">
+    <a class="brand" href="#accueil" aria-label="Le Chef à Abidjan, accueil"><span class="brand-mark" aria-hidden="true">C</span><span>Le Chef <small>à Abidjan</small></span></a>
+    <nav aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#menu">La carte</a><a href="#galerie">Nos plats</a><a href="#contact">Contact</a></nav>
+    <a class="header-order" href="https://wa.me/2250710066132?text=Bonjour%20Le%20Chef%20%C3%A0%20Abidjan%2C%20je%20souhaite%20passer%20une%20commande." target="_blank" rel="noopener noreferrer">Commander <span aria-hidden="true">↗</span></a>
   </header>
-  
-  <h1>Le Chef à Abidjan</h1>
-  <p>Restaurant Africain & Grillades. Livraison à domicile en 30min.</p>
-  
-  <div class="bloc presentation">
-    <div>
-      <p>Le meilleur Attiéké Poisson Braisé et Poulet Braisé de Cocody. Frais, Rapide, Délicieux. Commandez sur WhatsApp</p>
-    </div>
-    <div class="banniere">
-      <h1>Nous vous souhaitons la vienbenue</h1>
-    </div>
-  
 
-  </div>
-  
-  <h2 id="menu">Notre Menu</h2>
-  <ol>
-    <li>Attiéké Poisson Braisé : 6000F</li>
-    <li>Poulet Braisé + Alloco : 5500F</li>
-    <li>Tchep Sénégalaise      : 5500F</li>
-    <li>Garba Special          : 2500F</li>
-  </ol>
-  
-  <h2 id="galerie">Nos Plats</h2>
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-copy"><p class="eyebrow"><span></span> CUISINE AFRICAINE · COCODY</p><h1>Les saveurs<br>de chez <em>nous.</em></h1><p class="hero-lead">Poisson braisé, poulet, attiéké et spécialités ivoiriennes préparés avec soin. Le bon goût du partage, tout près de vous à Abidjan.</p><div class="hero-actions"><a class="button button-green" href="https://wa.me/2250710066132?text=Bonjour%20Le%20Chef%20%C3%A0%20Abidjan%2C%20je%20voudrais%20commander." target="_blank" rel="noopener noreferrer">Commander sur WhatsApp <span aria-hidden="true">↗</span></a><a class="text-link" href="#menu">Voir la carte <span aria-hidden="true">↓</span></a></div><div class="hero-foot"><span class="hero-flower" aria-hidden="true">✳</span><span><b>Fraîcheur, générosité, saveur</b><small>À emporter ou livré à Cocody</small></span></div></div>
+      <div class="hero-photo"><img src="restaurant.png" alt="Le restaurant Le Chef à Abidjan, à Cocody" fetchpriority="high"><div class="photo-caption"><span>Bienvenue chez Le Chef</span><span>ABIDJAN · COCODY</span></div><div class="photo-seal" aria-hidden="true">BON<br>& LOCAL</div></div>
+    </section>
 
+    <section class="promise-row" aria-label="Nos engagements"><div><span aria-hidden="true">✦</span><p><b>Bien préparé</b><small>Des plats faits avec attention</small></p></div><div><span aria-hidden="true">♨</span><p><b>Tout près de vous</b><small>À Cocody, Abidjan</small></p></div><div><span aria-hidden="true">♡</span><p><b>À partager</b><small>Le plaisir de la cuisine d’ici</small></p></div></section>
 
-    <div class="galerie">
-    
-      <div class="bloc plats">
+    <section class="menu-section wrap" id="menu"><div class="section-head"><div><p class="eyebrow">À TABLE !</p><h2>Les favoris du Chef</h2><p>Des classiques généreux, préparés à la commande.</p></div><a class="text-link" href="https://wa.me/2250710066132?text=Bonjour%2C%20pouvez-vous%20me%20confirmer%20la%20disponibilit%C3%A9%20et%20le%20prix%20des%20plats%20%3F" target="_blank" rel="noopener noreferrer">Demander la carte complète ↗</a></div>
+      <div class="menu-grid">
+        <article class="dish-card"><div class="dish-image"><img src="poisson.png" alt="Poisson braisé servi avec son accompagnement" loading="lazy"><span class="dish-tag">LE CLASSIQUE</span></div><div class="dish-info"><div><h3>Attiéké poisson braisé</h3><p>Poisson braisé, attiéké et accompagnements.</p></div><strong>6 000 <small>FCFA</small></strong></div><a class="dish-order" href="https://wa.me/2250710066132?text=Bonjour%2C%20je%20voudrais%20commander%20un%20atti%C3%A9k%C3%A9%20poisson%20brais%C3%A9." target="_blank" rel="noopener noreferrer">Commander ce plat <span aria-hidden="true">↗</span></a></article>
+        <article class="dish-card"><div class="dish-image"><img src="pouletalloco.png" alt="Poulet braisé accompagné d’alloco" loading="lazy"><span class="dish-tag">À PARTAGER</span></div><div class="dish-info"><div><h3>Poulet braisé & alloco</h3><p>Poulet braisé et bananes plantain dorées.</p></div><strong>5 500 <small>FCFA</small></strong></div><a class="dish-order" href="https://wa.me/2250710066132?text=Bonjour%2C%20je%20voudrais%20commander%20un%20poulet%20brais%C3%A9%20avec%20alloco." target="_blank" rel="noopener noreferrer">Commander ce plat <span aria-hidden="true">↗</span></a></article>
+        <article class="dish-card"><div class="dish-image"><img src="tchep.png" alt="Tchep sénégalais" loading="lazy"><span class="dish-tag">LE GÉNÉREUX</span></div><div class="dish-info"><div><h3>Tchep sénégalais</h3><p>Un plat complet, coloré et plein de goût.</p></div><strong>5 500 <small>FCFA</small></strong></div><a class="dish-order" href="https://wa.me/2250710066132?text=Bonjour%2C%20je%20voudrais%20commander%20un%20tchep%20s%C3%A9n%C3%A9galais." target="_blank" rel="noopener noreferrer">Commander ce plat <span aria-hidden="true">↗</span></a></article>
+        <article class="dish-card"><div class="dish-image"><img src="attiekep.png" alt="Attiéké accompagné de poisson" loading="lazy"><span class="dish-tag">LE SPÉCIAL</span></div><div class="dish-info"><div><h3>Garba spécial</h3><p>Attiéké et poisson, le plaisir à l’ivoirienne.</p></div><strong>2 500 <small>FCFA</small></strong></div><a class="dish-order" href="https://wa.me/2250710066132?text=Bonjour%2C%20je%20voudrais%20commander%20un%20garba%20sp%C3%A9cial." target="_blank" rel="noopener noreferrer">Commander ce plat <span aria-hidden="true">↗</span></a></article>
+      </div><p class="menu-note">Prix indiqués en FCFA. Pour connaître les accompagnements, disponibilités et frais de livraison, contactez-nous sur WhatsApp.</p>
+    </section>
 
-        <div class="plats pains">
+    <section class="gallery-section" id="galerie"><div class="wrap"><div class="gallery-head"><div><p class="eyebrow">CUISINÉ AVEC CŒUR</p><h2>Un aperçu de<br><em>nos spécialités.</em></h2></div><p>Des grillades aux plats du quotidien, il y a toujours une bonne raison de se retrouver autour de la table.</p></div><div class="gallery-grid"><figure class="gallery-card gallery-feature"><img src="waoh2.jpg" alt="Poulet accompagné de riz" loading="lazy"><figcaption>Poulet & riz</figcaption></figure><figure class="gallery-card"><img src="pouletfrite2.jpg" alt="Poulet frit" loading="lazy"><figcaption>Poulet frit</figcaption></figure><figure class="gallery-card"><img src="placali.jpg" alt="Placali et sauce" loading="lazy"><figcaption>Placali sauce</figcaption></figure><figure class="gallery-card"><img src="foutou3.jpg" alt="Spécialité à base d’attiéké" loading="lazy"><figcaption>Saveurs locales</figcaption></figure><figure class="gallery-card"><img src="tchep.jpg" alt="Plat de tchep" loading="lazy"><figcaption>Tchep</figcaption></figure><figure class="gallery-card"><img src="abolo.jpg" alt="Abolo, spécialité locale" loading="lazy"><figcaption>Abolo</figcaption></figure><figure class="gallery-card"><img src="pouletalloco2.png" alt="Poulet et alloco" loading="lazy"><figcaption>Poulet & alloco</figcaption></figure></div></div></section>
 
-          <img src="pain1.jpg" alt="Pain au ">
-          <img src="pain2.jpg" alt="Pain au ">
-          <img src="pain3.jpg" alt="Pain au">
-          <img src="pain4.jpg" alt="Pain au">
-          <img src="pain5.jpg" alt="Pain au ">
-          <img src="pain6.jpg" alt="Pain au ">
-          <img src="painA1.jpg" alt="Pain au ">
+    <section class="bread-section wrap"><div class="bread-copy"><p class="eyebrow">UN PETIT PLUS DU QUARTIER</p><h2>Envie de pain frais ?</h2><p>Retrouvez aussi une sélection de pains à Cocody. Écrivez-nous pour connaître les disponibilités du jour.</p><a class="text-link" href="https://wa.me/2250710066132?text=Bonjour%2C%20quels%20pains%20sont%20disponibles%20aujourd%E2%80%99hui%20%3F" target="_blank" rel="noopener noreferrer">Demander les disponibilités ↗</a></div><div class="bread-pictures"><img src="pain1.jpg" alt="Pain frais du quartier" loading="lazy"><img src="pain3.jpg" alt="Sélection de pains" loading="lazy"><img src="pain5.jpg" alt="Pain à partager" loading="lazy"></div></section>
 
-          <br>
-          <p> Pains Emergent de Cocody</p>
-          <h2 id="contact">Commandez Maintenant</h2>
-          <a href="https://wa.me/2250710066132" class="btn">Commandez sur WhatsApp</a>
-        </div>
-       
-          <br>
+    <section class="order-section" id="contact"><div class="order-inner"><p class="eyebrow">ON VOUS ATTEND</p><h2>Un bon plat, tout près.</h2><p>Commandez simplement par WhatsApp. Nous vous confirmerons la disponibilité et les modalités de livraison à Cocody.</p><a class="button button-light" href="https://wa.me/2250710066132?text=Bonjour%20Le%20Chef%20%C3%A0%20Abidjan%2C%20je%20souhaite%20commander.%20Pouvez-vous%20m%E2%80%99indiquer%20les%20plats%20disponibles%20%3F" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">◉</span> Commander sur WhatsApp <span aria-hidden="true">↗</span></a><small>Abidjan · Cocody · +225 07 10 06 61 32</small></div></section>
+  </main>
 
-       <div class="plats - braisé">
-
-         <img src="poisson.png" alt="poisson">
-         <img src="pouletalloco.png" alt="Poulet">
-         <img src="attiekep.png" alt="Attiéké">
-         <img src="tchep.png" alt="Tchep">
-         <img src="pouletfrite2.jpg" alt="Poulet Frite">
-         <img src="waoh2.jpg" alt="Poulet au riz">
-         <img src="waoh3.jpg" alt="Poulet Attiéké Frite">
-      
-         <br>
-          <p>C'est ici que ce prépare la gastronomie de chez nous </p>
-         <h2 id="contact">Commandez Maintenant</h2>
-         <a href="https://wa.me/2250710066132" class="btn">Commandez sur WhatsApp</a>
-       </div>
-
-          <br>
-
-       <div class="plats - africains">
-
-         <img src="placali.jpg" alt="Bon Placali">
-         <img src="placali2.jpg" alt="Placali sauce raine">
-         <img src="foutou3.jpg" alt="Attiéké">
-         <img src="tchep.jpg" alt="Tchep">
-         <img src="foutou5.jpg" alt="Poulet Frite">
-         <img src="abolo.jpg" alt="Poulet au riz">
-         <img src="placali3.jpg" alt="Poulet Attiéké Frite">
-      
-          <br>
-          <p>ICI c'est chez nous </p>
-         <h2 id="contact">Commandez Maintenant</h2>
-         <a href="https://wa.me/2250710066132" class="btn">Commandez sur WhatsApp</a>
-       </div>
-
-
-
-
-      </div>
-    
-
-    </div>
-
-  <footer>
-    <p>©2026 Le Chef à Abidjan. Livraison 24/7.</p>
-    <p>Abidjan, Cocody. 0710066132</p>
-  </footer>
-  
+  <footer class="footer"><a class="brand footer-brand" href="#accueil"><span class="brand-mark" aria-hidden="true">C</span><span>Le Chef <small>à Abidjan</small></span></a><p>Cuisine africaine & grillades à Cocody.</p><div class="footer-links"><a href="#menu">La carte</a><a href="#galerie">Nos plats</a><a href="https://wa.me/2250710066132" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a></div><small>© 2026 Le Chef à Abidjan · Abidjan, Cocody</small></footer>
 </body>
 </html>
